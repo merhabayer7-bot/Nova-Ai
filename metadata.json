@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI",
+  "description": "Minimalist AI assistant with real-time conversations, memory persistence, voice control, and integrated image generation/recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
